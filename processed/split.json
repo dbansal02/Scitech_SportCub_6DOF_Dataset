@@ -1,0 +1,2387 @@
+{
+ "schema": "scitech.split.v1",
+ "rate_hz": 60.0,
+ "frozen_before_fitting": true,
+ "rules": {
+  "block_s": [
+   3.0,
+   10.0
+  ],
+  "guard_s": 0.5,
+  "hold_fraction": 0.25,
+  "hold_rule": "k=round(n/4), >=1 if n>=3, evenly spaced, alternating test/validation",
+  "stratum": "airframe x excitation label",
+  "label_rule": "stick-rate RMS; single channel if top >= 1.8x second; quiet if top < 0.6 1/s; else mixed"
+ },
+ "summary_s": {
+  "train": 489.8,
+  "validation": 83.1,
+  "test": 88.0
+ },
+ "by_stratum_s": {
+  "A/aileron": {
+   "train": 4.8,
+   "validation": 0,
+   "test": 0
+  },
+  "A/mixed": {
+   "train": 185.4,
+   "validation": 32.9,
+   "test": 34.5
+  },
+  "A/quiet": {
+   "train": 16.5,
+   "validation": 9.8,
+   "test": 3.8
+  },
+  "A/rudder": {
+   "train": 8.5,
+   "validation": 0,
+   "test": 0
+  },
+  "A/throttle": {
+   "train": 5.8,
+   "validation": 0,
+   "test": 0
+  },
+  "C/aileron": {
+   "train": 13.3,
+   "validation": 3.1,
+   "test": 3.1
+  },
+  "C/elevator": {
+   "train": 28.7,
+   "validation": 3.8,
+   "test": 4.0
+  },
+  "C/mixed": {
+   "train": 20.2,
+   "validation": 0,
+   "test": 4.2
+  },
+  "C/rudder": {
+   "train": 6.7,
+   "validation": 0,
+   "test": 3.5
+  },
+  "C/throttle": {
+   "train": 14.8,
+   "validation": 0,
+   "test": 3.5
+  },
+  "B/mixed": {
+   "train": 173.8,
+   "validation": 33.5,
+   "test": 31.4
+  },
+  "B/quiet": {
+   "train": 5.4,
+   "validation": 0,
+   "test": 0
+  },
+  "B/throttle": {
+   "train": 6.0,
+   "validation": 0,
+   "test": 0
+  }
+ },
+ "by_record_s": {
+  "A1_free": {
+   "train": 91.9,
+   "validation": 6.8,
+   "test": 12.9
+  },
+  "A2_free": {
+   "train": 72.8,
+   "validation": 14.6,
+   "test": 12.6
+  },
+  "A3_free": {
+   "train": 56.3,
+   "validation": 21.3,
+   "test": 12.8
+  },
+  "B1_circuit": {
+   "train": 30.8,
+   "validation": 7.5,
+   "test": 5.0
+  },
+  "B2_circuit": {
+   "train": 146.6,
+   "validation": 25.9,
+   "test": 26.4
+  },
+  "B3_circuit": {
+   "train": 7.7,
+   "validation": 0,
+   "test": 0
+  },
+  "C1_elevator": {
+   "train": 42.0,
+   "validation": 6.9,
+   "test": 7.1
+  },
+  "C2_throttle": {
+   "train": 25.6,
+   "validation": 0,
+   "test": 7.6
+  },
+  "C3_rudder": {
+   "train": 16.1,
+   "validation": 0,
+   "test": 3.5
+  }
+ },
+ "blocks": [
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 2012,
+   "stop": 2228,
+   "t0_s": 33.5333,
+   "t1_s": 37.1333,
+   "duration_s": 3.6,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.758,
+    1.107,
+    0.762,
+    0.486
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 2368,
+   "stop": 2674,
+   "t0_s": 39.4667,
+   "t1_s": 44.5667,
+   "duration_s": 5.1,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.839,
+    0.629,
+    0.734,
+    0.184
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 9739,
+   "stop": 10032,
+   "t0_s": 162.3167,
+   "t1_s": 167.2,
+   "duration_s": 4.883,
+   "label": "rudder",
+   "stick_rate_rms": [
+    1.336,
+    1.126,
+    0.976,
+    2.936
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 10067,
+   "stop": 10266,
+   "t0_s": 167.7833,
+   "t1_s": 171.1,
+   "duration_s": 3.317,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.297,
+    0.722,
+    0.985,
+    0.651
+   ],
+   "role": "test"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 10590,
+   "stop": 10827,
+   "t0_s": 176.5,
+   "t1_s": 180.45,
+   "duration_s": 3.95,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.81,
+    0.992,
+    0.873,
+    0.968
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 11313,
+   "stop": 11596,
+   "t0_s": 188.55,
+   "t1_s": 193.2667,
+   "duration_s": 4.717,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.766,
+    0.477,
+    0.868,
+    0.462
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 11755,
+   "stop": 11942,
+   "t0_s": 195.9167,
+   "t1_s": 199.0333,
+   "duration_s": 3.117,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.608,
+    1.073,
+    1.04,
+    0.437
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 12056,
+   "stop": 12276,
+   "t0_s": 200.9333,
+   "t1_s": 204.6,
+   "duration_s": 3.667,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.223,
+    1.038,
+    1.177,
+    0.488
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 13436,
+   "stop": 13700,
+   "t0_s": 223.9333,
+   "t1_s": 228.3333,
+   "duration_s": 4.4,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.13,
+    0.991,
+    1.345,
+    0.862
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 13711,
+   "stop": 13944,
+   "t0_s": 228.5167,
+   "t1_s": 232.4,
+   "duration_s": 3.883,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.423,
+    1.192,
+    1.034,
+    0.561
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 14848,
+   "stop": 15136,
+   "t0_s": 247.4667,
+   "t1_s": 252.2667,
+   "duration_s": 4.8,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.966,
+    2.256,
+    1.471,
+    1.269
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 15166,
+   "stop": 15454,
+   "t0_s": 252.7667,
+   "t1_s": 257.5667,
+   "duration_s": 4.8,
+   "label": "aileron",
+   "stick_rate_rms": [
+    1.254,
+    1.913,
+    3.92,
+    0.712
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 15799,
+   "stop": 16040,
+   "t0_s": 263.3167,
+   "t1_s": 267.3333,
+   "duration_s": 4.017,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.69,
+    0.475,
+    0.375,
+    0.742
+   ],
+   "role": "test"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 16448,
+   "stop": 16687,
+   "t0_s": 274.1333,
+   "t1_s": 278.1167,
+   "duration_s": 3.983,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.453,
+    0.831,
+    0.646,
+    0.897
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 16960,
+   "stop": 17237,
+   "t0_s": 282.6667,
+   "t1_s": 287.2833,
+   "duration_s": 4.617,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.036,
+    1.089,
+    1.097,
+    0.785
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 18130,
+   "stop": 18314,
+   "t0_s": 302.1667,
+   "t1_s": 305.2333,
+   "duration_s": 3.067,
+   "label": "quiet",
+   "stick_rate_rms": [
+    0.376,
+    0.588,
+    0.549,
+    0.592
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 18482,
+   "stop": 18786,
+   "t0_s": 308.0333,
+   "t1_s": 313.1,
+   "duration_s": 5.067,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.527,
+    1.05,
+    1.285,
+    0.496
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 19150,
+   "stop": 19339,
+   "t0_s": 319.1667,
+   "t1_s": 322.3167,
+   "duration_s": 3.15,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.211,
+    1.537,
+    1.139,
+    0.661
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 19451,
+   "stop": 19662,
+   "t0_s": 324.1833,
+   "t1_s": 327.7,
+   "duration_s": 3.517,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.914,
+    0.867,
+    1.296,
+    0.435
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 19859,
+   "stop": 20050,
+   "t0_s": 330.9833,
+   "t1_s": 334.1667,
+   "duration_s": 3.183,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.501,
+    0.609,
+    0.576,
+    0.561
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 20534,
+   "stop": 20847,
+   "t0_s": 342.2333,
+   "t1_s": 347.45,
+   "duration_s": 5.217,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.228,
+    2.472,
+    2.467,
+    1.376
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 20861,
+   "stop": 21196,
+   "t0_s": 347.6833,
+   "t1_s": 353.2667,
+   "duration_s": 5.583,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.694,
+    1.096,
+    0.892,
+    1.091
+   ],
+   "role": "test"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 21438,
+   "stop": 21679,
+   "t0_s": 357.3,
+   "t1_s": 361.3167,
+   "duration_s": 4.017,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.644,
+    0.665,
+    0.729,
+    0.889
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 22346,
+   "stop": 22736,
+   "t0_s": 372.4333,
+   "t1_s": 378.9333,
+   "duration_s": 6.5,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.695,
+    1.139,
+    0.653,
+    0.561
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 22910,
+   "stop": 23131,
+   "t0_s": 381.8333,
+   "t1_s": 385.5167,
+   "duration_s": 3.683,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.026,
+    0.886,
+    0.587,
+    0.871
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A1_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 23386,
+   "stop": 23735,
+   "t0_s": 389.7667,
+   "t1_s": 395.5833,
+   "duration_s": 5.817,
+   "label": "throttle",
+   "stick_rate_rms": [
+    2.242,
+    1.137,
+    1.099,
+    0.691
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 402,
+   "stop": 805,
+   "t0_s": 6.7,
+   "t1_s": 13.4167,
+   "duration_s": 6.717,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.725,
+    1.101,
+    1.061,
+    1.051
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 1346,
+   "stop": 1834,
+   "t0_s": 22.4333,
+   "t1_s": 30.5667,
+   "duration_s": 8.133,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.037,
+    2.251,
+    1.956,
+    0.534
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 3072,
+   "stop": 3306,
+   "t0_s": 51.2,
+   "t1_s": 55.1,
+   "duration_s": 3.9,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.785,
+    1.032,
+    0.663,
+    0.646
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 3633,
+   "stop": 3843,
+   "t0_s": 60.55,
+   "t1_s": 64.05,
+   "duration_s": 3.5,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.772,
+    1.062,
+    1.074,
+    0.979
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 4011,
+   "stop": 4255,
+   "t0_s": 66.85,
+   "t1_s": 70.9167,
+   "duration_s": 4.067,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.753,
+    0.906,
+    1.031,
+    0.719
+   ],
+   "role": "test"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 4370,
+   "stop": 4746,
+   "t0_s": 72.8333,
+   "t1_s": 79.1,
+   "duration_s": 6.267,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.248,
+    1.678,
+    2.554,
+    0.655
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 4757,
+   "stop": 5110,
+   "t0_s": 79.2833,
+   "t1_s": 85.1667,
+   "duration_s": 5.883,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.95,
+    1.056,
+    1.194,
+    0.872
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 5212,
+   "stop": 5432,
+   "t0_s": 86.8667,
+   "t1_s": 90.5333,
+   "duration_s": 3.667,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.912,
+    2.22,
+    1.995,
+    0.785
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 5626,
+   "stop": 5867,
+   "t0_s": 93.7667,
+   "t1_s": 97.7833,
+   "duration_s": 4.017,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.139,
+    1.586,
+    1.235,
+    0.467
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 5873,
+   "stop": 6281,
+   "t0_s": 97.8833,
+   "t1_s": 104.6833,
+   "duration_s": 6.8,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.813,
+    0.675,
+    0.398,
+    1.084
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 6390,
+   "stop": 6653,
+   "t0_s": 106.5,
+   "t1_s": 110.8833,
+   "duration_s": 4.383,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.029,
+    0.915,
+    0.87,
+    0.923
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 6721,
+   "stop": 6970,
+   "t0_s": 112.0167,
+   "t1_s": 116.1667,
+   "duration_s": 4.15,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.792,
+    0.551,
+    0.527,
+    0.865
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 7214,
+   "stop": 7432,
+   "t0_s": 120.2333,
+   "t1_s": 123.8667,
+   "duration_s": 3.633,
+   "label": "rudder",
+   "stick_rate_rms": [
+    0.385,
+    0.526,
+    0.549,
+    1.016
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 7988,
+   "stop": 8501,
+   "t0_s": 133.1333,
+   "t1_s": 141.6833,
+   "duration_s": 8.55,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.425,
+    0.738,
+    0.307,
+    0.862
+   ],
+   "role": "test"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 8990,
+   "stop": 9206,
+   "t0_s": 149.8333,
+   "t1_s": 153.4333,
+   "duration_s": 3.6,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.749,
+    1.338,
+    1.325,
+    0.945
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 9469,
+   "stop": 9650,
+   "t0_s": 157.8167,
+   "t1_s": 160.8333,
+   "duration_s": 3.017,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.766,
+    1.346,
+    1.019,
+    1.157
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 9730,
+   "stop": 9916,
+   "t0_s": 162.1667,
+   "t1_s": 165.2667,
+   "duration_s": 3.1,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.146,
+    1.149,
+    1.083,
+    0.599
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 9951,
+   "stop": 10185,
+   "t0_s": 165.85,
+   "t1_s": 169.75,
+   "duration_s": 3.9,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.579,
+    0.854,
+    0.898,
+    0.58
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 10204,
+   "stop": 10506,
+   "t0_s": 170.0667,
+   "t1_s": 175.1,
+   "duration_s": 5.033,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.101,
+    0.678,
+    0.382,
+    0.432
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 10900,
+   "stop": 11122,
+   "t0_s": 181.6667,
+   "t1_s": 185.3667,
+   "duration_s": 3.7,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.596,
+    1.194,
+    0.997,
+    0.478
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A2_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 11803,
+   "stop": 12048,
+   "t0_s": 196.7167,
+   "t1_s": 200.8,
+   "duration_s": 4.083,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.763,
+    0.619,
+    0.812,
+    0.999
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 300,
+   "stop": 584,
+   "t0_s": 5.0,
+   "t1_s": 9.7333,
+   "duration_s": 4.733,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.585,
+    1.259,
+    1.215,
+    1.006
+   ],
+   "role": "test"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 1330,
+   "stop": 1558,
+   "t0_s": 22.1667,
+   "t1_s": 25.9667,
+   "duration_s": 3.8,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.244,
+    0.484,
+    0.057,
+    0.809
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 2500,
+   "stop": 2724,
+   "t0_s": 41.6667,
+   "t1_s": 45.4,
+   "duration_s": 3.733,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.701,
+    0.554,
+    0.542,
+    0.738
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 3177,
+   "stop": 3543,
+   "t0_s": 52.95,
+   "t1_s": 59.05,
+   "duration_s": 6.1,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.665,
+    0.912,
+    0.527,
+    0.893
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 3719,
+   "stop": 4065,
+   "t0_s": 61.9833,
+   "t1_s": 67.75,
+   "duration_s": 5.767,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.963,
+    1.224,
+    1.579,
+    1.215
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 5227,
+   "stop": 5439,
+   "t0_s": 87.1167,
+   "t1_s": 90.65,
+   "duration_s": 3.533,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.976,
+    0.866,
+    0.624,
+    1.312
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 6003,
+   "stop": 6239,
+   "t0_s": 100.05,
+   "t1_s": 103.9833,
+   "duration_s": 3.933,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.817,
+    0.831,
+    0.382,
+    0.613
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 6377,
+   "stop": 6631,
+   "t0_s": 106.2833,
+   "t1_s": 110.5167,
+   "duration_s": 4.233,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.665,
+    0.764,
+    0.533,
+    0.324
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 6800,
+   "stop": 7054,
+   "t0_s": 113.3333,
+   "t1_s": 117.5667,
+   "duration_s": 4.233,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.605,
+    1.864,
+    1.833,
+    0.614
+   ],
+   "role": "test"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 7349,
+   "stop": 7609,
+   "t0_s": 122.4833,
+   "t1_s": 126.8167,
+   "duration_s": 4.333,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.089,
+    0.422,
+    0.517,
+    0.768
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 8333,
+   "stop": 8635,
+   "t0_s": 138.8833,
+   "t1_s": 143.9167,
+   "duration_s": 5.033,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.612,
+    0.677,
+    0.454,
+    0.705
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 8846,
+   "stop": 9125,
+   "t0_s": 147.4333,
+   "t1_s": 152.0833,
+   "duration_s": 4.65,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.822,
+    1.014,
+    0.507,
+    0.654
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 9385,
+   "stop": 9615,
+   "t0_s": 156.4167,
+   "t1_s": 160.25,
+   "duration_s": 3.833,
+   "label": "quiet",
+   "stick_rate_rms": [
+    0.43,
+    0.241,
+    0.162,
+    0.336
+   ],
+   "role": "test"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 9978,
+   "stop": 10290,
+   "t0_s": 166.3,
+   "t1_s": 171.5,
+   "duration_s": 5.2,
+   "label": "quiet",
+   "stick_rate_rms": [
+    0.303,
+    0.267,
+    0.247,
+    0.354
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 10407,
+   "stop": 10699,
+   "t0_s": 173.45,
+   "t1_s": 178.3167,
+   "duration_s": 4.867,
+   "label": "quiet",
+   "stick_rate_rms": [
+    0.411,
+    0.302,
+    0.217,
+    0.425
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 10704,
+   "stop": 11293,
+   "t0_s": 178.4,
+   "t1_s": 188.2167,
+   "duration_s": 9.817,
+   "label": "quiet",
+   "stick_rate_rms": [
+    0.478,
+    0.413,
+    0.245,
+    0.29
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 11488,
+   "stop": 11692,
+   "t0_s": 191.4667,
+   "t1_s": 194.8667,
+   "duration_s": 3.4,
+   "label": "quiet",
+   "stick_rate_rms": [
+    0.414,
+    0.368,
+    0.151,
+    0.095
+   ],
+   "role": "train"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 12056,
+   "stop": 12398,
+   "t0_s": 200.9333,
+   "t1_s": 206.6333,
+   "duration_s": 5.7,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.415,
+    0.735,
+    0.434,
+    0.39
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "A3_free",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "start": 12672,
+   "stop": 12879,
+   "t0_s": 211.2,
+   "t1_s": 214.65,
+   "duration_s": 3.45,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.717,
+    1.16,
+    0.635,
+    0.647
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B1_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 6788,
+   "stop": 7089,
+   "t0_s": 113.1333,
+   "t1_s": 118.15,
+   "duration_s": 5.017,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.595,
+    0.731,
+    0.0,
+    0.542
+   ],
+   "role": "test"
+  },
+  {
+   "record": "B1_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 7119,
+   "stop": 7420,
+   "t0_s": 118.65,
+   "t1_s": 123.6667,
+   "duration_s": 5.017,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.559,
+    0.886,
+    0.0,
+    0.0
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B1_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 7487,
+   "stop": 7810,
+   "t0_s": 124.7833,
+   "t1_s": 130.1667,
+   "duration_s": 5.383,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.235,
+    0.915,
+    0.644,
+    0.852
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B1_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 7840,
+   "stop": 8162,
+   "t0_s": 130.6667,
+   "t1_s": 136.0333,
+   "duration_s": 5.367,
+   "label": "quiet",
+   "stick_rate_rms": [
+    0.471,
+    0.258,
+    0.346,
+    0.198
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B1_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 8176,
+   "stop": 8750,
+   "t0_s": 136.2667,
+   "t1_s": 145.8333,
+   "duration_s": 9.567,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.969,
+    1.322,
+    0.75,
+    0.321
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B1_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 8758,
+   "stop": 9211,
+   "t0_s": 145.9667,
+   "t1_s": 153.5167,
+   "duration_s": 7.55,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.275,
+    1.533,
+    1.242,
+    0.794
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "B1_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 9397,
+   "stop": 9725,
+   "t0_s": 156.6167,
+   "t1_s": 162.0833,
+   "duration_s": 5.467,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.606,
+    0.875,
+    1.453,
+    0.554
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 0,
+   "stop": 513,
+   "t0_s": 0.0,
+   "t1_s": 8.55,
+   "duration_s": 8.55,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.687,
+    0.583,
+    0.397,
+    0.64
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 543,
+   "stop": 1056,
+   "t0_s": 9.05,
+   "t1_s": 17.6,
+   "duration_s": 8.55,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.187,
+    1.259,
+    0.691,
+    0.553
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 1117,
+   "stop": 1654,
+   "t0_s": 18.6167,
+   "t1_s": 27.5667,
+   "duration_s": 8.95,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.678,
+    0.753,
+    0.232,
+    0.767
+   ],
+   "role": "test"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 1684,
+   "stop": 2220,
+   "t0_s": 28.0667,
+   "t1_s": 37.0,
+   "duration_s": 8.933,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.803,
+    0.837,
+    0.632,
+    0.422
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 2227,
+   "stop": 2704,
+   "t0_s": 37.1167,
+   "t1_s": 45.0667,
+   "duration_s": 7.95,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.009,
+    0.576,
+    0.363,
+    0.683
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 2711,
+   "stop": 3290,
+   "t0_s": 45.1833,
+   "t1_s": 54.8333,
+   "duration_s": 9.65,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.192,
+    1.2,
+    0.993,
+    0.849
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 3300,
+   "stop": 3662,
+   "t0_s": 55.0,
+   "t1_s": 61.0333,
+   "duration_s": 6.033,
+   "label": "throttle",
+   "stick_rate_rms": [
+    1.18,
+    0.465,
+    0.283,
+    0.407
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 3668,
+   "stop": 4245,
+   "t0_s": 61.1333,
+   "t1_s": 70.75,
+   "duration_s": 9.617,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.92,
+    0.942,
+    0.558,
+    0.604
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 4275,
+   "stop": 4852,
+   "t0_s": 71.25,
+   "t1_s": 80.8667,
+   "duration_s": 9.617,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.341,
+    0.641,
+    0.406,
+    0.945
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 4882,
+   "stop": 5459,
+   "t0_s": 81.3667,
+   "t1_s": 90.9833,
+   "duration_s": 9.617,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.863,
+    0.757,
+    0.354,
+    0.942
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 5489,
+   "stop": 6066,
+   "t0_s": 91.4833,
+   "t1_s": 101.1,
+   "duration_s": 9.617,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.843,
+    0.668,
+    0.454,
+    0.867
+   ],
+   "role": "test"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 6096,
+   "stop": 6673,
+   "t0_s": 101.6,
+   "t1_s": 111.2167,
+   "duration_s": 9.617,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.711,
+    0.718,
+    0.66,
+    0.901
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 6703,
+   "stop": 7280,
+   "t0_s": 111.7167,
+   "t1_s": 121.3333,
+   "duration_s": 9.617,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.594,
+    0.662,
+    0.376,
+    0.521
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 7428,
+   "stop": 7924,
+   "t0_s": 123.8,
+   "t1_s": 132.0667,
+   "duration_s": 8.267,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.689,
+    0.66,
+    0.351,
+    0.595
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 7954,
+   "stop": 8449,
+   "t0_s": 132.5667,
+   "t1_s": 140.8167,
+   "duration_s": 8.25,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.827,
+    0.573,
+    0.462,
+    0.473
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 8458,
+   "stop": 8983,
+   "t0_s": 140.9667,
+   "t1_s": 149.7167,
+   "duration_s": 8.75,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.414,
+    0.879,
+    1.3,
+    0.433
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 9017,
+   "stop": 9326,
+   "t0_s": 150.2833,
+   "t1_s": 155.4333,
+   "duration_s": 5.15,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.544,
+    0.981,
+    0.783,
+    0.29
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 9356,
+   "stop": 9666,
+   "t0_s": 155.9333,
+   "t1_s": 161.1,
+   "duration_s": 5.167,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.177,
+    0.855,
+    0.952,
+    0.63
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 9919,
+   "stop": 10386,
+   "t0_s": 165.3167,
+   "t1_s": 173.1,
+   "duration_s": 7.783,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.882,
+    1.293,
+    0.896,
+    0.753
+   ],
+   "role": "test"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 10416,
+   "stop": 10882,
+   "t0_s": 173.6,
+   "t1_s": 181.3667,
+   "duration_s": 7.767,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.8,
+    1.062,
+    0.433,
+    0.569
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 10912,
+   "stop": 11378,
+   "t0_s": 181.8667,
+   "t1_s": 189.6333,
+   "duration_s": 7.767,
+   "label": "mixed",
+   "stick_rate_rms": [
+    0.749,
+    0.852,
+    0.485,
+    0.733
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 11408,
+   "stop": 11875,
+   "t0_s": 190.1333,
+   "t1_s": 197.9167,
+   "duration_s": 7.783,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.282,
+    0.605,
+    0.167,
+    0.96
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 12111,
+   "stop": 12593,
+   "t0_s": 201.85,
+   "t1_s": 209.8833,
+   "duration_s": 8.033,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.151,
+    0.89,
+    0.461,
+    1.008
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "B2_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 12621,
+   "stop": 13092,
+   "t0_s": 210.35,
+   "t1_s": 218.2,
+   "duration_s": 7.85,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.296,
+    1.464,
+    2.085,
+    1.03
+   ],
+   "role": "train"
+  },
+  {
+   "record": "B3_circuit",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "start": 7801,
+   "stop": 8264,
+   "t0_s": 130.0167,
+   "t1_s": 137.7333,
+   "duration_s": 7.717,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.363,
+    1.727,
+    2.001,
+    1.286
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 1261,
+   "stop": 1479,
+   "t0_s": 21.0167,
+   "t1_s": 24.65,
+   "duration_s": 3.633,
+   "label": "aileron",
+   "stick_rate_rms": [
+    0.0,
+    0.006,
+    7.125,
+    1.95
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 1741,
+   "stop": 1930,
+   "t0_s": 29.0167,
+   "t1_s": 32.1667,
+   "duration_s": 3.15,
+   "label": "aileron",
+   "stick_rate_rms": [
+    1.101,
+    0.081,
+    7.582,
+    2.328
+   ],
+   "role": "test"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 3125,
+   "stop": 3328,
+   "t0_s": 52.0833,
+   "t1_s": 55.4667,
+   "duration_s": 3.383,
+   "label": "aileron",
+   "stick_rate_rms": [
+    1.269,
+    1.434,
+    5.684,
+    1.908
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 3988,
+   "stop": 4174,
+   "t0_s": 66.4667,
+   "t1_s": 69.5667,
+   "duration_s": 3.1,
+   "label": "aileron",
+   "stick_rate_rms": [
+    0.0,
+    0.006,
+    7.143,
+    2.725
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 5676,
+   "stop": 5860,
+   "t0_s": 94.6,
+   "t1_s": 97.6667,
+   "duration_s": 3.067,
+   "label": "aileron",
+   "stick_rate_rms": [
+    1.092,
+    1.406,
+    5.863,
+    1.905
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 8574,
+   "stop": 8763,
+   "t0_s": 142.9,
+   "t1_s": 146.05,
+   "duration_s": 3.15,
+   "label": "aileron",
+   "stick_rate_rms": [
+    0.0,
+    0.003,
+    5.724,
+    1.072
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 11152,
+   "stop": 11352,
+   "t0_s": 185.8667,
+   "t1_s": 189.2,
+   "duration_s": 3.333,
+   "label": "elevator",
+   "stick_rate_rms": [
+    0.664,
+    5.473,
+    0.218,
+    0.0
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 11668,
+   "stop": 11851,
+   "t0_s": 194.4667,
+   "t1_s": 197.5167,
+   "duration_s": 3.05,
+   "label": "elevator",
+   "stick_rate_rms": [
+    1.364,
+    6.176,
+    0.65,
+    0.211
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 12506,
+   "stop": 12743,
+   "t0_s": 208.4333,
+   "t1_s": 212.3833,
+   "duration_s": 3.95,
+   "label": "elevator",
+   "stick_rate_rms": [
+    0.827,
+    6.196,
+    0.345,
+    0.126
+   ],
+   "role": "test"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 12979,
+   "stop": 13167,
+   "t0_s": 216.3167,
+   "t1_s": 219.45,
+   "duration_s": 3.133,
+   "label": "elevator",
+   "stick_rate_rms": [
+    1.287,
+    7.276,
+    0.359,
+    0.227
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 13495,
+   "stop": 13702,
+   "t0_s": 224.9167,
+   "t1_s": 228.3667,
+   "duration_s": 3.45,
+   "label": "elevator",
+   "stick_rate_rms": [
+    0.855,
+    8.261,
+    0.391,
+    0.213
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 13899,
+   "stop": 14145,
+   "t0_s": 231.65,
+   "t1_s": 235.75,
+   "duration_s": 4.1,
+   "label": "elevator",
+   "stick_rate_rms": [
+    0.566,
+    4.563,
+    0.28,
+    0.169
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 14385,
+   "stop": 14613,
+   "t0_s": 239.75,
+   "t1_s": 243.55,
+   "duration_s": 3.8,
+   "label": "elevator",
+   "stick_rate_rms": [
+    0.799,
+    5.942,
+    0.212,
+    0.123
+   ],
+   "role": "validation"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 15317,
+   "stop": 15693,
+   "t0_s": 255.2833,
+   "t1_s": 261.55,
+   "duration_s": 6.267,
+   "label": "elevator",
+   "stick_rate_rms": [
+    0.675,
+    5.158,
+    0.15,
+    0.128
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C1_elevator",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 16468,
+   "stop": 16790,
+   "t0_s": 274.4667,
+   "t1_s": 279.8333,
+   "duration_s": 5.367,
+   "label": "elevator",
+   "stick_rate_rms": [
+    0.853,
+    4.953,
+    0.604,
+    0.215
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C2_throttle",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 7981,
+   "stop": 8199,
+   "t0_s": 133.0167,
+   "t1_s": 136.65,
+   "duration_s": 3.633,
+   "label": "throttle",
+   "stick_rate_rms": [
+    2.383,
+    1.086,
+    0.045,
+    0.222
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C2_throttle",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 10203,
+   "stop": 10468,
+   "t0_s": 170.05,
+   "t1_s": 174.4667,
+   "duration_s": 4.417,
+   "label": "mixed",
+   "stick_rate_rms": [
+    2.654,
+    1.889,
+    0.29,
+    0.216
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C2_throttle",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 10768,
+   "stop": 10984,
+   "t0_s": 179.4667,
+   "t1_s": 183.0667,
+   "duration_s": 3.6,
+   "label": "throttle",
+   "stick_rate_rms": [
+    2.582,
+    1.429,
+    0.342,
+    0.248
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C2_throttle",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 11223,
+   "stop": 11603,
+   "t0_s": 187.05,
+   "t1_s": 193.3833,
+   "duration_s": 6.333,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.964,
+    1.211,
+    0.75,
+    0.326
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C2_throttle",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 13205,
+   "stop": 13413,
+   "t0_s": 220.0833,
+   "t1_s": 223.55,
+   "duration_s": 3.467,
+   "label": "throttle",
+   "stick_rate_rms": [
+    2.532,
+    1.259,
+    0.216,
+    0.201
+   ],
+   "role": "test"
+  },
+  {
+   "record": "C2_throttle",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 13665,
+   "stop": 13903,
+   "t0_s": 227.75,
+   "t1_s": 231.7167,
+   "duration_s": 3.967,
+   "label": "throttle",
+   "stick_rate_rms": [
+    2.139,
+    0.89,
+    0.007,
+    0.281
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C2_throttle",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 15253,
+   "stop": 15502,
+   "t0_s": 254.2167,
+   "t1_s": 258.3667,
+   "duration_s": 4.15,
+   "label": "mixed",
+   "stick_rate_rms": [
+    2.258,
+    1.524,
+    0.165,
+    0.211
+   ],
+   "role": "test"
+  },
+  {
+   "record": "C2_throttle",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 16251,
+   "stop": 16469,
+   "t0_s": 270.85,
+   "t1_s": 274.4833,
+   "duration_s": 3.633,
+   "label": "throttle",
+   "stick_rate_rms": [
+    2.194,
+    1.081,
+    0.413,
+    0.257
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C3_rudder",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 12501,
+   "stop": 12705,
+   "t0_s": 208.35,
+   "t1_s": 211.75,
+   "duration_s": 3.4,
+   "label": "rudder",
+   "stick_rate_rms": [
+    0.0,
+    0.005,
+    1.272,
+    6.749
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C3_rudder",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 13856,
+   "stop": 14068,
+   "t0_s": 230.9333,
+   "t1_s": 234.4667,
+   "duration_s": 3.533,
+   "label": "rudder",
+   "stick_rate_rms": [
+    0.216,
+    1.871,
+    0.835,
+    4.945
+   ],
+   "role": "test"
+  },
+  {
+   "record": "C3_rudder",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 14323,
+   "stop": 14518,
+   "t0_s": 238.7167,
+   "t1_s": 241.9667,
+   "duration_s": 3.25,
+   "label": "rudder",
+   "stick_rate_rms": [
+    0.0,
+    0.0,
+    0.513,
+    5.287
+   ],
+   "role": "train"
+  },
+  {
+   "record": "C3_rudder",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "start": 17002,
+   "stop": 17568,
+   "t0_s": 283.3667,
+   "t1_s": 292.8,
+   "duration_s": 9.433,
+   "label": "mixed",
+   "stick_rate_rms": [
+    1.525,
+    1.697,
+    0.62,
+    1.124
+   ],
+   "role": "train"
+  }
+ ]
+}

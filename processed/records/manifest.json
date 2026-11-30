@@ -1,0 +1,675 @@
+{
+ "schema": "scitech.manual-grid.v2",
+ "rate_hz": 60.0,
+ "state_names": [
+  "x_n",
+  "y_e",
+  "z_d",
+  "u",
+  "v",
+  "w",
+  "q_w",
+  "q_x",
+  "q_y",
+  "q_z",
+  "p",
+  "q",
+  "r"
+ ],
+ "input_names": [
+  "throttle",
+  "elevator",
+  "aileron",
+  "rudder"
+ ],
+ "euler_names": [
+  "phi",
+  "theta",
+  "psi"
+ ],
+ "preprocessing": "processing/ (frame-clock recovery, 25-frame local cubic, 60 Hz grid, no filter)",
+ "command_semantics": "u_cmd = mean of zero-order-held stick over [t_k, t_k+1); throttle in [0,1], elevator/aileron/rudder in [-1,1] (stick, upstream of the receiver)",
+ "gate": {
+  "flight_mode": 0,
+  "mocap_tracked": 1,
+  "mode_change_in_interval": 0,
+  "speed_mps": [
+   1.5,
+   14.0
+  ],
+  "min_run_s": 3.0
+ },
+ "receiver_note": "Manual mode still has the receiver's rate-gyro correction active (visible on the surfaces, cannot be disabled); identified parameters are effective manual-mode values.",
+ "records": [
+  {
+   "name": "A1_free",
+   "file": "A1_free.npz",
+   "sha256": "6cc968112532af7dd34ac087073500e3108eec8f61f6432238d88061c6facecc",
+   "source_bag": "A1_free/A1_free_0.mcap",
+   "source_sha256": "7874f0cace20bda16fb7560a7ade539353fa88e113f4b659781718a3844e855f",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "excitation": "free maneuvering, all four channels",
+   "usable_window_s": null,
+   "samples": 24529,
+   "camera_rate_hz": 240.00075826413854,
+   "jitter_std_ms": 1.6959940910339355,
+   "dropped_frames": 15654,
+   "clock_method": "global",
+   "tracked_fraction": 0.8237596314566431,
+   "manual_runs": [
+    [
+     33.53333333333333,
+     37.13333333333333
+    ],
+    [
+     39.46666666666667,
+     44.56666666666667
+    ],
+    [
+     162.31666666666666,
+     167.2
+    ],
+    [
+     167.78333333333333,
+     171.1
+    ],
+    [
+     176.5,
+     180.45
+    ],
+    [
+     188.55,
+     193.26666666666668
+    ],
+    [
+     195.91666666666666,
+     199.03333333333333
+    ],
+    [
+     200.93333333333334,
+     204.6
+    ],
+    [
+     223.93333333333334,
+     228.33333333333334
+    ],
+    [
+     228.51666666666668,
+     232.4
+    ],
+    [
+     247.46666666666667,
+     257.56666666666666
+    ],
+    [
+     263.31666666666666,
+     267.3333333333333
+    ],
+    [
+     274.1333333333333,
+     278.1166666666667
+    ],
+    [
+     282.6666666666667,
+     287.28333333333336
+    ],
+    [
+     302.1666666666667,
+     305.23333333333335
+    ],
+    [
+     308.03333333333336,
+     313.1
+    ],
+    [
+     319.1666666666667,
+     322.31666666666666
+    ],
+    [
+     324.18333333333334,
+     327.7
+    ],
+    [
+     330.98333333333335,
+     334.1666666666667
+    ],
+    [
+     342.23333333333335,
+     347.45
+    ],
+    [
+     347.68333333333334,
+     353.26666666666665
+    ],
+    [
+     357.3,
+     361.31666666666666
+    ],
+    [
+     372.43333333333334,
+     378.93333333333334
+    ],
+    [
+     381.8333333333333,
+     385.51666666666665
+    ],
+    [
+     389.76666666666665,
+     395.5833333333333
+    ]
+   ],
+   "manual_run_s": 112.15,
+   "split_order": 6
+  },
+  {
+   "name": "A2_free",
+   "file": "A2_free.npz",
+   "sha256": "328c3009fa3dbb97c4bc9076e13ec508f0cfcda304249f448f999158a4665b1b",
+   "source_bag": "A2_free/A2_free_0.mcap",
+   "source_sha256": "360244cfe3e5a43b60607f2d236753d6e33f0b3228936a0651ffa461ec5949dc",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "excitation": "free maneuvering",
+   "usable_window_s": null,
+   "samples": 12777,
+   "camera_rate_hz": 240.01427857192724,
+   "jitter_std_ms": 1.734523344039917,
+   "dropped_frames": 7495,
+   "clock_method": "global",
+   "tracked_fraction": 0.8357987007904829,
+   "manual_runs": [
+    [
+     6.7,
+     13.416666666666666
+    ],
+    [
+     22.433333333333334,
+     30.566666666666666
+    ],
+    [
+     51.2,
+     55.1
+    ],
+    [
+     60.55,
+     64.05
+    ],
+    [
+     66.85,
+     70.91666666666667
+    ],
+    [
+     72.83333333333333,
+     79.1
+    ],
+    [
+     79.28333333333333,
+     85.16666666666667
+    ],
+    [
+     86.86666666666666,
+     90.53333333333333
+    ],
+    [
+     93.76666666666667,
+     97.78333333333333
+    ],
+    [
+     97.88333333333334,
+     104.68333333333334
+    ],
+    [
+     106.5,
+     110.88333333333334
+    ],
+    [
+     112.01666666666667,
+     116.16666666666667
+    ],
+    [
+     120.23333333333333,
+     123.86666666666666
+    ],
+    [
+     133.13333333333333,
+     141.68333333333334
+    ],
+    [
+     149.83333333333334,
+     153.43333333333334
+    ],
+    [
+     157.81666666666666,
+     160.83333333333334
+    ],
+    [
+     162.16666666666666,
+     165.26666666666668
+    ],
+    [
+     165.85,
+     169.75
+    ],
+    [
+     170.06666666666666,
+     175.1
+    ],
+    [
+     181.66666666666666,
+     185.36666666666667
+    ],
+    [
+     196.71666666666667,
+     200.8
+    ]
+   ],
+   "manual_run_s": 100.1,
+   "split_order": 7
+  },
+  {
+   "name": "A3_free",
+   "file": "A3_free.npz",
+   "sha256": "a0644260621b383f59af907edd6215992382091d4a65e2a049d8abc98b6fa722",
+   "source_bag": "A3_free/A3_free_0.mcap",
+   "source_sha256": "216e90b810668dd155ecadac1f40eb2eabcd8680047a670779ff520da338adae",
+   "session": "2026-06-30",
+   "airframe": "A",
+   "excitation": "free maneuvering with quiet segments",
+   "usable_window_s": null,
+   "samples": 14847,
+   "camera_rate_hz": 239.99748025219588,
+   "jitter_std_ms": 1.5298587799072265,
+   "dropped_frames": 12343,
+   "clock_method": "global",
+   "tracked_fraction": 0.7759143261264903,
+   "manual_runs": [
+    [
+     5.0,
+     9.733333333333333
+    ],
+    [
+     22.166666666666668,
+     25.966666666666665
+    ],
+    [
+     41.666666666666664,
+     45.4
+    ],
+    [
+     52.95,
+     59.05
+    ],
+    [
+     61.983333333333334,
+     67.75
+    ],
+    [
+     87.11666666666666,
+     90.65
+    ],
+    [
+     100.05,
+     103.98333333333333
+    ],
+    [
+     106.28333333333333,
+     110.51666666666667
+    ],
+    [
+     113.33333333333333,
+     117.56666666666666
+    ],
+    [
+     122.48333333333333,
+     126.81666666666666
+    ],
+    [
+     138.88333333333333,
+     143.91666666666666
+    ],
+    [
+     147.43333333333334,
+     152.08333333333334
+    ],
+    [
+     156.41666666666666,
+     160.25
+    ],
+    [
+     166.3,
+     171.5
+    ],
+    [
+     173.45,
+     178.31666666666666
+    ],
+    [
+     178.4,
+     188.21666666666667
+    ],
+    [
+     191.46666666666667,
+     194.86666666666667
+    ],
+    [
+     200.93333333333334,
+     206.63333333333333
+    ],
+    [
+     211.2,
+     214.65
+    ]
+   ],
+   "manual_run_s": 90.35,
+   "split_order": 8
+  },
+  {
+   "name": "B1_circuit",
+   "file": "B1_circuit.npz",
+   "sha256": "7d071e1f523832e5e55aa6151416373adfd578129ec991f9efb843c53ff4bbde",
+   "source_bag": "B1_circuit/B1_circuit_0.mcap",
+   "source_sha256": "5563a8fa1a54e40e1cb3ea8f2f55a23aa3e2377fa7386b9813308a1901fdc5c3",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "excitation": "trimmed circuits",
+   "usable_window_s": null,
+   "samples": 10232,
+   "camera_rate_hz": 239.99809910615346,
+   "jitter_std_ms": 1.7214446067810059,
+   "dropped_frames": 2432,
+   "clock_method": "global",
+   "tracked_fraction": 0.9364738076622361,
+   "manual_runs": [
+    [
+     113.13333333333334,
+     123.66666666666667
+    ],
+    [
+     124.78333333333333,
+     136.03333333333333
+    ],
+    [
+     136.26666666666668,
+     145.83333333333334
+    ],
+    [
+     145.96666666666667,
+     153.51666666666668
+    ],
+    [
+     156.61666666666667,
+     162.08333333333334
+    ]
+   ],
+   "manual_run_s": 44.36666666666667,
+   "split_order": 4
+  },
+  {
+   "name": "B2_circuit",
+   "file": "B2_circuit.npz",
+   "sha256": "b3c40dcdf4a861d7862a781122795d0df00b52d6bcae0397afd4bc766a3ac915",
+   "source_bag": "B2_circuit/B2_circuit_0.mcap",
+   "source_sha256": "e515d60a11e92f1f209d635840c6c92c361bddfbefcc3faa2f4a10c12410318f",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "excitation": "trimmed circuits with throttle changes",
+   "usable_window_s": null,
+   "samples": 13349,
+   "camera_rate_hz": 239.99894989890925,
+   "jitter_std_ms": 1.5611417055130006,
+   "dropped_frames": 1123,
+   "clock_method": "global",
+   "tracked_fraction": 0.9766274627312908,
+   "manual_runs": [
+    [
+     0.0,
+     17.6
+    ],
+    [
+     18.616666666666667,
+     37.0
+    ],
+    [
+     37.11666666666667,
+     45.06666666666667
+    ],
+    [
+     45.18333333333333,
+     54.833333333333336
+    ],
+    [
+     55.0,
+     61.03333333333333
+    ],
+    [
+     61.13333333333333,
+     121.33333333333333
+    ],
+    [
+     123.8,
+     140.81666666666666
+    ],
+    [
+     140.96666666666667,
+     149.71666666666667
+    ],
+    [
+     150.28333333333333,
+     161.1
+    ],
+    [
+     165.31666666666666,
+     197.91666666666666
+    ],
+    [
+     201.85,
+     209.88333333333333
+    ],
+    [
+     210.35,
+     218.2
+    ]
+   ],
+   "manual_run_s": 204.88333333333333,
+   "split_order": 5
+  },
+  {
+   "name": "B3_circuit",
+   "file": "B3_circuit.npz",
+   "sha256": "630993e273c33f3b0650b34c1640bf277d1d2340e9cb77a30480621495c8f403",
+   "source_bag": "B3_circuit/B3_circuit_0.mcap",
+   "source_sha256": "890ff00bdffed9bbfa46cea0380341a74bba845d9f4a4ee1b6473567f95a5c40",
+   "session": "2026-08-03",
+   "airframe": "B",
+   "excitation": "single circuit segment",
+   "usable_window_s": null,
+   "samples": 8277,
+   "camera_rate_hz": 240.0040870672196,
+   "jitter_std_ms": 1.0637962102890013,
+   "dropped_frames": 603,
+   "clock_method": "global",
+   "tracked_fraction": 0.9801860577503927,
+   "manual_runs": [
+    [
+     130.01666666666668,
+     137.73333333333332
+    ]
+   ],
+   "manual_run_s": 7.716666666666667,
+   "split_order": 3
+  },
+  {
+   "name": "C1_elevator",
+   "file": "C1_elevator.npz",
+   "sha256": "8e4e295f5420db6c5b90d6abc3301ee7c6d4c9347fcc4bb4502a2fe3cef32c33",
+   "source_bag": "C1_elevator/C1_elevator_0.mcap",
+   "source_sha256": "e1f2bd7a0ebfada49f2e923451c79e34e739db8988949e7c50eb1dcbb2986cd2",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "excitation": "elevator and aileron inputs",
+   "usable_window_s": null,
+   "samples": 17532,
+   "camera_rate_hz": 239.99891839476325,
+   "jitter_std_ms": 1.5966663837432862,
+   "dropped_frames": 5346,
+   "clock_method": "global",
+   "tracked_fraction": 0.9147273556924481,
+   "manual_runs": [
+    [
+     21.016666666666666,
+     24.65
+    ],
+    [
+     29.016666666666666,
+     32.166666666666664
+    ],
+    [
+     52.083333333333336,
+     55.46666666666667
+    ],
+    [
+     66.46666666666667,
+     69.56666666666666
+    ],
+    [
+     94.6,
+     97.66666666666667
+    ],
+    [
+     142.9,
+     146.05
+    ],
+    [
+     185.86666666666667,
+     189.2
+    ],
+    [
+     194.46666666666667,
+     197.51666666666668
+    ],
+    [
+     208.43333333333334,
+     212.38333333333333
+    ],
+    [
+     216.31666666666666,
+     219.45
+    ],
+    [
+     224.91666666666666,
+     228.36666666666667
+    ],
+    [
+     231.65,
+     235.75
+    ],
+    [
+     239.75,
+     243.55
+    ],
+    [
+     255.28333333333333,
+     261.55
+    ],
+    [
+     274.46666666666664,
+     279.8333333333333
+    ]
+   ],
+   "manual_run_s": 55.93333333333333,
+   "split_order": 2
+  },
+  {
+   "name": "C2_throttle",
+   "file": "C2_throttle.npz",
+   "sha256": "98d851c0e602c1c5c750065af3c479a5cfb68cb98e041277451a6a16c1048bd5",
+   "source_bag": "C2_throttle/C2_throttle_0.mcap",
+   "source_sha256": "599c3af8f15df997e7d670bb3ab9cf3ad0fac25ae1514be47f59099819107405",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "excitation": "throttle inputs",
+   "usable_window_s": null,
+   "samples": 24290,
+   "camera_rate_hz": 240.00023816572812,
+   "jitter_std_ms": 1.6245912551879882,
+   "dropped_frames": 6390,
+   "clock_method": "global",
+   "tracked_fraction": 0.9276657060518732,
+   "manual_runs": [
+    [
+     133.01666666666668,
+     136.65
+    ],
+    [
+     170.05,
+     174.46666666666667
+    ],
+    [
+     179.46666666666667,
+     183.06666666666666
+    ],
+    [
+     187.05,
+     193.38333333333333
+    ],
+    [
+     220.08333333333334,
+     223.55
+    ],
+    [
+     227.75,
+     231.71666666666667
+    ],
+    [
+     254.21666666666667,
+     258.3666666666667
+    ],
+    [
+     270.85,
+     274.48333333333335
+    ]
+   ],
+   "manual_run_s": 33.2,
+   "split_order": 0
+  },
+  {
+   "name": "C3_rudder",
+   "file": "C3_rudder.npz",
+   "sha256": "b607cff48158fb2ae0b827ce7b866cee102b524c9db5d750851cb667fc9bb409",
+   "source_bag": "C3_rudder/C3_rudder_0.mcap",
+   "source_sha256": "55834582dd916d1ac70fd45853e7f572a2569261813db5d17a94890c5278e597",
+   "session": "2026-08-03",
+   "airframe": "C",
+   "excitation": "rudder inputs",
+   "usable_window_s": null,
+   "samples": 17650,
+   "camera_rate_hz": 239.99862269719887,
+   "jitter_std_ms": 1.5178404808044432,
+   "dropped_frames": 4696,
+   "clock_method": "global",
+   "tracked_fraction": 0.9260056657223796,
+   "manual_runs": [
+    [
+     208.35,
+     211.75
+    ],
+    [
+     230.93333333333334,
+     234.46666666666667
+    ],
+    [
+     238.71666666666667,
+     241.96666666666667
+    ],
+    [
+     283.3666666666667,
+     292.8
+    ]
+   ],
+   "manual_run_s": 19.616666666666667,
+   "split_order": 1
+  }
+ ],
+ "total_manual_run_s": 668.3166666666666
+}

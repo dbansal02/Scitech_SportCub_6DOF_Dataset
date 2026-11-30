@@ -1,0 +1,75 @@
+{
+  "name": "B1_circuit",
+  "camera_rate_hz": 240.0,
+  "model_rate_hz": 60.0,
+  "decimation": 4,
+  "samples": 10232,
+  "clock": {
+    "origin_log_time_s": 1785785003.6787846,
+    "log_seconds_per_frame": 0.004166699668557335,
+    "rate_from_log_clock_hz": 239.99809910615346,
+    "jitter_std_ms": 1.7214446067810059,
+    "dropped_frames": 2432,
+    "raw_messages": 38733,
+    "segments": 47,
+    "method": "global",
+    "global_fit_jitter_ms": 1.7214446067810059,
+    "global_fit_rate_hz": 239.99809910615346
+  },
+  "validity": {
+    "valid_fraction": 0.9364738076622361,
+    "causal_valid_fraction": 0.9351055512118843,
+    "safe_fraction": 0.6551016419077405
+  },
+  "fit_residual": {
+    "position_rms_mm": [
+      0.051751982395774415,
+      0.07629413624778883,
+      0.1014084071081751
+    ],
+    "rotation_rms_deg": 0.09731273587020783
+  },
+  "native_power_above_model_nyquist": {
+    "body_rates": {
+      "runs": 12,
+      "fraction_above_30_hz": 0.00100784629607073,
+      "fraction_above_20_hz": 0.0023100742005470994
+    },
+    "body_velocity": {
+      "runs": 12,
+      "fraction_above_30_hz": 1.324293191288733e-05,
+      "fraction_above_20_hz": 3.776802656918407e-05
+    }
+  },
+  "smoother": {
+    "window_frames": 25,
+    "window_s": 0.10416666666666667,
+    "causal_window_frames": 37,
+    "amplitude_retained": {
+      "2_hz": 0.9993651599792215,
+      "5_hz": 0.9771708675950599,
+      "10_hz": 0.7294161995089586,
+      "15_hz": 0.1819699145165613,
+      "20_hz": 0.22196950605150328,
+      "30_hz": 0.12805905845116344
+    }
+  },
+  "accel_consistency_w25": {
+    "v_b_max_abs_diff": 2.828848266744899e-13,
+    "omega_b_max_abs_diff": 3.552713678800501e-15
+  },
+  "record": "B1_circuit",
+  "source_bag": "B1_circuit/B1_circuit_0.mcap",
+  "source_sha256": "5563a8fa1a54e40e1cb3ea8f2f55a23aa3e2377fa7386b9813308a1901fdc5c3",
+  "session": "2026-08-03",
+  "airframe": "B",
+  "excitation": "trim, SAFE then manual",
+  "usable_window_s": null,
+  "manual": {
+    "gated_s": 45.7,
+    "runs": 5,
+    "clock_suspect_s": 0.0,
+    "run_s": 44.36666666666667,
+    "longest_run_s": 11.25
+  }
+}

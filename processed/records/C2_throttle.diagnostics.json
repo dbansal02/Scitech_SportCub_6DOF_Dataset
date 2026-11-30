@@ -1,0 +1,75 @@
+{
+  "name": "C2_throttle",
+  "camera_rate_hz": 240.0,
+  "model_rate_hz": 60.0,
+  "decimation": 4,
+  "samples": 24290,
+  "clock": {
+    "origin_log_time_s": 1785787774.8054593,
+    "log_seconds_per_frame": 0.004166662531849101,
+    "rate_from_log_clock_hz": 240.00023816572812,
+    "jitter_std_ms": 1.6245912551879882,
+    "dropped_frames": 6390,
+    "raw_messages": 90773,
+    "segments": 138,
+    "method": "global",
+    "global_fit_jitter_ms": 1.6245912551879882,
+    "global_fit_rate_hz": 240.00023816572812
+  },
+  "validity": {
+    "valid_fraction": 0.9276657060518732,
+    "causal_valid_fraction": 0.9240016467682174,
+    "safe_fraction": 0.8347879785920131
+  },
+  "fit_residual": {
+    "position_rms_mm": [
+      0.053988948296414256,
+      0.08875879184493074,
+      0.11703257222187403
+    ],
+    "rotation_rms_deg": 0.1050331440027491
+  },
+  "native_power_above_model_nyquist": {
+    "body_rates": {
+      "runs": 27,
+      "fraction_above_30_hz": 0.00022018354453883627,
+      "fraction_above_20_hz": 0.00045926503851826783
+    },
+    "body_velocity": {
+      "runs": 27,
+      "fraction_above_30_hz": 9.53387642267271e-06,
+      "fraction_above_20_hz": 2.352008963616269e-05
+    }
+  },
+  "smoother": {
+    "window_frames": 25,
+    "window_s": 0.10416666666666667,
+    "causal_window_frames": 37,
+    "amplitude_retained": {
+      "2_hz": 0.9993651599792215,
+      "5_hz": 0.9771708675950599,
+      "10_hz": 0.7294161995089586,
+      "15_hz": 0.1819699145165613,
+      "20_hz": 0.22196950605150328,
+      "30_hz": 0.12805905845116344
+    }
+  },
+  "accel_consistency_w25": {
+    "v_b_max_abs_diff": 4.1389114358025836e-13,
+    "omega_b_max_abs_diff": 3.991251773527438e-14
+  },
+  "record": "C2_throttle",
+  "source_bag": "C2_throttle/C2_throttle_0.mcap",
+  "source_sha256": "599c3af8f15df997e7d670bb3ab9cf3ad0fac25ae1514be47f59099819107405",
+  "session": "2026-08-03",
+  "airframe": "C",
+  "excitation": "aileron stick excitation",
+  "usable_window_s": null,
+  "manual": {
+    "gated_s": 63.333333333333336,
+    "runs": 8,
+    "clock_suspect_s": 0.0,
+    "run_s": 33.2,
+    "longest_run_s": 6.333333333333333
+  }
+}

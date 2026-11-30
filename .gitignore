@@ -1,0 +1,6 @@
+outputs/
+rosbags/
+__pycache__/
+*.py[cod]
+.venv/
+release_assets/

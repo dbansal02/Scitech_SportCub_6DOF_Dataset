@@ -1,0 +1,75 @@
+{
+  "name": "A2_free",
+  "camera_rate_hz": 240.0,
+  "model_rate_hz": 60.0,
+  "decimation": 4,
+  "samples": 12777,
+  "clock": {
+    "origin_log_time_s": 1782838526.5699978,
+    "log_seconds_per_frame": 0.004166418789540144,
+    "rate_from_log_clock_hz": 240.01427857192724,
+    "jitter_std_ms": 1.734523344039917,
+    "dropped_frames": 7495,
+    "raw_messages": 43716,
+    "segments": 275,
+    "method": "global",
+    "global_fit_jitter_ms": 1.734523344039917,
+    "global_fit_rate_hz": 240.01427857192724
+  },
+  "validity": {
+    "valid_fraction": 0.8357987007904829,
+    "causal_valid_fraction": 0.8286765281364953,
+    "safe_fraction": 0.0
+  },
+  "fit_residual": {
+    "position_rms_mm": [
+      0.10417378583969329,
+      0.1833977777994102,
+      0.2091686195740923
+    ],
+    "rotation_rms_deg": 0.18427896271534855
+  },
+  "native_power_above_model_nyquist": {
+    "body_rates": {
+      "runs": 13,
+      "fraction_above_30_hz": 0.0022596915584111366,
+      "fraction_above_20_hz": 0.0049866888119791215
+    },
+    "body_velocity": {
+      "runs": 13,
+      "fraction_above_30_hz": 1.764347389469712e-05,
+      "fraction_above_20_hz": 6.126271697211603e-05
+    }
+  },
+  "smoother": {
+    "window_frames": 25,
+    "window_s": 0.10416666666666667,
+    "causal_window_frames": 37,
+    "amplitude_retained": {
+      "2_hz": 0.9993651599792215,
+      "5_hz": 0.9771708675950599,
+      "10_hz": 0.7294161995089586,
+      "15_hz": 0.1819699145165613,
+      "20_hz": 0.22196950605150328,
+      "30_hz": 0.12805905845116344
+    }
+  },
+  "accel_consistency_w25": {
+    "v_b_max_abs_diff": 3.4727776210274897e-13,
+    "omega_b_max_abs_diff": 3.275157922644212e-14
+  },
+  "record": "A2_free",
+  "source_bag": "A2_free/A2_free_0.mcap",
+  "source_sha256": "360244cfe3e5a43b60607f2d236753d6e33f0b3228936a0651ffa461ec5949dc",
+  "session": "2026-06-30",
+  "airframe": "A",
+  "excitation": "free manoeuvring, all axes",
+  "usable_window_s": null,
+  "manual": {
+    "gated_s": 163.23333333333332,
+    "runs": 21,
+    "clock_suspect_s": 0.0,
+    "run_s": 100.1,
+    "longest_run_s": 8.55
+  }
+}
